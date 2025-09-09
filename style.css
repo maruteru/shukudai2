@@ -1,0 +1,129 @@
+body {
+  margin: 0;
+  font-family: "Rounded Mplus 1c", "Yu Gothic", sans-serif;
+  background: #fffbea; /* やさしい黄色 */
+  color: #444;
+  text-align: center;
+}
+
+/* ヘッダー */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: white;
+  border-bottom: 2px solid #f0e4b3;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #ff6a00;
+}
+
+nav a {
+  margin: 0 1rem;
+  color: #444;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #ff6a00;
+}
+
+/* ヒーロー */
+.hero {
+  padding: 4rem 2rem 2rem;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  color: #ff6a00;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #555;
+}
+
+/* イラスト */
+.illustration img {
+  width: 100%;
+  max-width: 1200px;
+  display: block;
+  margin: auto;
+}
+
+/* カード */
+.card {
+  background: white;
+  margin: 2rem auto;
+  padding: 2rem;
+  border-radius: 25px;
+  max-width: 900px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+/* アクションリスト */
+.action-list {
+  list-style: none;
+  padding: 0;
+}
+
+.action-list li {
+  margin: 0.8rem 0;
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #ff6a00;
+}
+
+/* 17の目標グリッド */
+.goals-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.goal {
+  background: #ffe28a;
+  padding: 1rem;
+  border-radius: 15px;
+  font-weight: bold;
+  color: #444;
+  transition: 0.3s;
+}
+
+.goal:hover {
+  background: #ffcc70;
+  transform: translateY(-5px);
+}
+
+/* フッター */
+footer {
+  background: #fff2cc;
+  padding: 1.5rem;
+  margin-top: 2rem;
+  color: #444;
+  font-size: 0.9rem;
+  border-top: 2px solid #f0e4b3;
+}
+
+/* アニメーション */
+.fade-in {
+  opacity: 0;
+  transform: translateY(40px);
+  animation: fadeInUp 1s forwards;
+}
+
+@keyframes fadeInUp {
+  to { opacity: 1; transform: translateY(0); }
+}
